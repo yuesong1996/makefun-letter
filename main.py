@@ -29,11 +29,11 @@ LETTER = (
     "You have rewritten that message to your landlord eleven times since "
     "11:47. The twelfth will not bring back your $740 deposit; the true "
     "one might. Send me the angry draft and the lease page with the "
-    "yellow mark. By nine tonight: one page, facts first, insult out, "
+    "yellow mark. By nine tonight: one calm page, facts first, insult out, "
     "the sum named once. Six dollars. Reply 'send it' and stop rewriting."
 )
 
-ENTRY = f"{COMPANY} — {SELLS}\nFor {FOR_WHOM} {PRICE}.\n\n{LETTER}\n"
+ENTRY = f"{COMPANY} — {SELLS}\nFor {FOR_WHOM}: {PRICE}.\n\n{LETTER}\n"
 
 
 def main() -> None:
